@@ -1,0 +1,23 @@
+.parent{
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 5px 5px 5px 5px rgb(26, 3, 73);
+    padding: 5px;
+    background-color: rgb(32, 198, 240);
+    border-radius: 10px;
+    color:rgb(26, 3, 73);
+}
+.log{
+    
+}
+.logo{ 
+   
+}
+.link{
+    display: flex;
+    gap: 40px;
+}
+.image{
+    height: 100%;
+    width: 100%;
+}

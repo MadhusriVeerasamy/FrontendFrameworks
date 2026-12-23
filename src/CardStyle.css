@@ -1,0 +1,33 @@
+.Parent{
+    background-color: rgb(170, 27, 27);
+    height: 300px;
+    width: 200px;
+    border-radius: 10px;
+    padding: 10px;
+    display: relatve;
+}
+.PdtImg{
+    height: 120px;
+    width: 180px;
+    position: relative;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+.c1{
+    background-color: pink;   
+}
+.c2{
+    background-color: black;
+}
+.c3{
+    background-color: greenyellow;
+}
+.Colors{
+    display: flex;
+    gap: 10px;
+}
+.PdtDes{
+    text-align: center;
+}
